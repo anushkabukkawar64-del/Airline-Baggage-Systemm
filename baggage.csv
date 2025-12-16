@@ -1,0 +1,6 @@
+tag_id,passenger_ticket,weight,dimensions,status
+BG101,TK1001,12,55x40x20,Checked-in
+BG102,TK1002,18,60x45x25,Loaded
+BG103,TK1003,10,50x55x20,Arrived
+BG104,TK1004,22,70x50x30,Missing
+BG105,TK1005,32,65x30x35,Checked-in
